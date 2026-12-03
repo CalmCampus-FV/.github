@@ -15,6 +15,6 @@ CalmCampus is a platform that helps universities spot wellbeing trends early, so
 We have a working prototype, and we're looking for **pilot partners** among universities in Belgium, the Netherlands and Luxembourg.
 
 ### Contact
-🌐 [CalmCampus.app](https://calmcampus.app) · ✉️ contact@calm.braunf.com
+🌐 [CalmCampus.app](https://calmcampus.app) · ✉️ contact@calmcampus.app
 
 <sub>Founded by Florian Braùn & Helene David · KU Leuven KICK Challenge</sub>
